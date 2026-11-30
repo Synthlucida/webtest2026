@@ -27,6 +27,8 @@
     { "url": "https://synthlucida.com/pagezen/free-website-builder.html", "name": "PAGEZEN - LANDING", "module": "generic" },
     { "url": "https://synthlucida.com/micharna/michani-liquidu-landing.html", "name": "MICHARNA - LANDING", "module": "generic" },
     { "url": "https://synthlucida.com/micharna/michani-liquidu.html", "name": "MICHARNA", "module": "generic" },
+    { "url": "https://synthlucida.com/dj-landing.html", "name": "DJ - LANDING", "module": "generic" },
+    { "url": "https://synthlucida.com/dj.html", "name": "DJ - MIXER", "module": "generic" },
     { "url": "https://synthlucida.com/draw-landing.html", "name": "DRAW - Landing", "module": "generic" },
     { "url": "https://synthlucida.com/draw.html", "name": "RelaxPlayer - DRAW", "module": "generic" },
     { "url": "https://synthlucida.com/relax.html", "name": "Ambient Flow", "module": "generic" }
