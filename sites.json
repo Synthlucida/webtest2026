@@ -30,6 +30,7 @@
     { "url": "https://synthlucida.com/dj-landing.html", "name": "DJ - LANDING", "module": "generic" },
     { "url": "https://synthlucida.com/dj.html", "name": "DJ - MIXER", "module": "generic" },
     { "url": "https://synthlucida.com/personalplayer/personalplayer.html", "name": "PERSONAL PLAYER - LANDING", "module": "generic" },
+    { "url": "https://synthlucida.com/chilloutplayer/chilloutplayer.html", "name": "CHILLOUT PLAYER - LANDING", "module": "generic" },
     { "url": "https://synthlucida.com/draw-landing.html", "name": "DRAW - Landing", "module": "generic" },
     { "url": "https://synthlucida.com/draw.html", "name": "RelaxPlayer - DRAW", "module": "generic" },
     { "url": "https://synthlucida.com/relax.html", "name": "Ambient Flow", "module": "generic" }
