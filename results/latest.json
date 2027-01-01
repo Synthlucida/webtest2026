@@ -1,8 +1,8 @@
 {
-  "run_at": "2027-01-01T01:20:19.628004+00:00",
+  "run_at": "2027-01-01T15:24:25.232416+00:00",
   "summary": {
-    "ok": 34,
-    "warn": 0,
+    "ok": 33,
+    "warn": 1,
     "fail": 0,
     "total": 34
   },
@@ -11,9 +11,9 @@
       "name": "SYNTHLUCIDA - Welcome",
       "url": "https://synthlucida.com",
       "module": "generic",
-      "checked_at": "2027-01-01T00:57:39.917725+00:00",
+      "checked_at": "2027-01-01T15:01:46.102779+00:00",
       "status_code": 200,
-      "load_time_ms": 2208,
+      "load_time_ms": 1549,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -84,9 +84,9 @@
       "name": "SYNTHLUCIDA - Welcome (CZ)",
       "url": "https://synthlucida.com/index-cz.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:57:49.780337+00:00",
+      "checked_at": "2027-01-01T15:01:55.039579+00:00",
       "status_code": 200,
-      "load_time_ms": 1411,
+      "load_time_ms": 1389,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -157,9 +157,9 @@
       "name": "Weather",
       "url": "https://synthlucida.com/weather.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:57:58.143089+00:00",
+      "checked_at": "2027-01-01T15:02:03.468150+00:00",
       "status_code": 200,
-      "load_time_ms": 6085,
+      "load_time_ms": 1472,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -188,7 +188,7 @@
           "clicked": true
         },
         {
-          "text": "Dnes\nSlabý ceďák\n6°\n3°",
+          "text": "Dnes\nSprška z nebe\n6°\n3°",
           "clicked": true
         },
         {
@@ -200,7 +200,7 @@
           "clicked": true
         },
         {
-          "text": "Po\nPeřina mraků\n2°\n1°",
+          "text": "Po\nSněhové nášupy\n2°\n0°",
           "clicked": true
         }
       ],
@@ -223,9 +223,9 @@
       "name": "Weather - EN",
       "url": "https://synthlucida.com/weather-en.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:58:08.527610+00:00",
+      "checked_at": "2027-01-01T15:02:09.492384+00:00",
       "status_code": 200,
-      "load_time_ms": 6752,
+      "load_time_ms": 8344,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -252,22 +252,6 @@
         {
           "text": "By weather",
           "clicked": true
-        },
-        {
-          "text": "Today\nRain\n5°\n2°",
-          "clicked": true
-        },
-        {
-          "text": "Sat\nCloud duvet\n5°\n2°",
-          "clicked": true
-        },
-        {
-          "text": "Sun\nThick drizzle\n5°\n-1°",
-          "clicked": true
-        },
-        {
-          "text": "Mon\nCloud duvet\n5°\n2°",
-          "clicked": true
         }
       ],
       "custom": null,
@@ -289,9 +273,9 @@
       "name": "NIGHT RAIN",
       "url": "https://synthlucida.com/night-rain-en.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:58:19.959539+00:00",
+      "checked_at": "2027-01-01T15:02:21.015869+00:00",
       "status_code": 200,
-      "load_time_ms": 930,
+      "load_time_ms": 805,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -331,37 +315,37 @@
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "7🌙\n🌧️\n7\n🌙",
+          "text": "3🌙\n3\n🌙",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "5💧\n🎡\n5\n💧",
+          "text": "9💧\n9\n💧",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "2💧\n2\n💧",
+          "text": "9🔥\n9\n🔥",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "8🔥\n8\n🔥",
+          "text": "10💧\n🌕\n10\n💧",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "10🔥\n🌕\n10\n🔥",
+          "text": "6🌙\n6\n🌙",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "1⭐\n🌑\n1\n⭐",
+          "text": "9⭐\n9\n⭐",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "3⭐\n3\n⭐",
+          "text": "5⭐\n🎡\n5\n⭐",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
@@ -399,9 +383,9 @@
       "name": "TAROT",
       "url": "https://synthlucida.com/player-tarot.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:58:47.970628+00:00",
+      "checked_at": "2027-01-01T15:02:49.087510+00:00",
       "status_code": 200,
-      "load_time_ms": 1522,
+      "load_time_ms": 1448,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -481,9 +465,9 @@
       "name": "HUB",
       "url": "https://synthlucida.com/hub.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:59:01.961816+00:00",
+      "checked_at": "2027-01-01T15:03:03.002009+00:00",
       "status_code": 200,
-      "load_time_ms": 1386,
+      "load_time_ms": 1390,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -504,11 +488,11 @@
           "clicked": true
         },
         {
-          "text": "All\n17",
+          "text": "All\n19",
           "clicked": true
         },
         {
-          "text": "Calm & relax\n4",
+          "text": "Calm & relax\n5",
           "clicked": true
         },
         {
@@ -516,7 +500,7 @@
           "clicked": true
         },
         {
-          "text": "Web & office\n5",
+          "text": "Web & office\n6",
           "clicked": true
         },
         {
@@ -547,9 +531,9 @@
       "name": "BIO",
       "url": "https://synthlucida.com/bio.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:59:12.435345+00:00",
+      "checked_at": "2027-01-01T15:03:13.762990+00:00",
       "status_code": 200,
-      "load_time_ms": 1039,
+      "load_time_ms": 1003,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -585,9 +569,9 @@
       "name": "SERVICES",
       "url": "https://synthlucida.com/services.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:59:15.414570+00:00",
+      "checked_at": "2027-01-01T15:03:16.696827+00:00",
       "status_code": 200,
-      "load_time_ms": 868,
+      "load_time_ms": 852,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -631,9 +615,9 @@
       "name": "Progrese",
       "url": "https://synthlucida.com/progrese/progrese-en.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:59:18.552429+00:00",
+      "checked_at": "2027-01-01T15:03:19.750152+00:00",
       "status_code": 200,
-      "load_time_ms": 1358,
+      "load_time_ms": 1272,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -697,9 +681,9 @@
       "name": "Progrese - Landing",
       "url": "https://synthlucida.com/progrese/progrese-landing.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:59:25.005605+00:00",
+      "checked_at": "2027-01-01T15:03:26.337355+00:00",
       "status_code": 200,
-      "load_time_ms": 1451,
+      "load_time_ms": 1805,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -730,9 +714,9 @@
       "name": "DZMASTER - Landing",
       "url": "https://synthlucida.com/dzmaster/dzmaster-landing-en.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:59:27.770203+00:00",
+      "checked_at": "2027-01-01T15:03:29.420503+00:00",
       "status_code": 200,
-      "load_time_ms": 1337,
+      "load_time_ms": 1315,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -763,9 +747,9 @@
       "name": "DZMASTER",
       "url": "https://synthlucida.com/dzmaster/dzmaster.html",
       "module": "generic",
-      "checked_at": "2027-01-01T00:59:30.854921+00:00",
+      "checked_at": "2027-01-01T15:03:32.363691+00:00",
       "status_code": 200,
-      "load_time_ms": 1304,
+      "load_time_ms": 1247,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -829,9 +813,9 @@
       "name": "RelaxPlayer - skutečný přehrávač",
       "url": "https://synthlucida.com/player.html",
       "module": "relaxplayer",
-      "checked_at": "2027-01-01T00:59:36.139157+00:00",
+      "checked_at": "2027-01-01T15:03:37.586644+00:00",
       "status_code": 200,
-      "load_time_ms": 1495,
+      "load_time_ms": 1493,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -915,12 +899,12 @@
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "element#34",
+          "text": "element#36",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "element#38",
+          "text": "element#40",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
@@ -950,17 +934,12 @@
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "element#48",
+          "text": "element#50",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "element#49",
-          "clicked": false,
-          "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
-        },
-        {
-          "text": "♡",
+          "text": "element#51",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
@@ -1155,12 +1134,7 @@
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "element#89",
-          "clicked": false,
-          "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
-        },
-        {
-          "text": "element#90",
+          "text": "♡",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
@@ -1230,7 +1204,17 @@
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
+          "text": "element#104",
+          "clicked": false,
+          "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
+        },
+        {
           "text": "element#105",
+          "clicked": false,
+          "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
+        },
+        {
+          "text": "element#107",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
@@ -1245,12 +1229,12 @@
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "element#138",
+          "text": "element#140",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "element#139",
+          "text": "element#141",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
@@ -1260,7 +1244,7 @@
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
-          "text": "element#141",
+          "text": "element#143",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
@@ -1303,7 +1287,7 @@
         "media_elements": [
           {
             "paused": false,
-            "currentTime": 0.1
+            "currentTime": 0.2
           },
           {
             "paused": true,
@@ -1345,9 +1329,9 @@
       "name": "RelaxPlayer - BLOCKS",
       "url": "https://synthlucida.com/game.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:02:45.146873+00:00",
+      "checked_at": "2027-01-01T15:06:48.937507+00:00",
       "status_code": 200,
-      "load_time_ms": 1587,
+      "load_time_ms": 1502,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -1411,9 +1395,9 @@
       "name": "XTALLY - DOKUMENTY",
       "url": "https://synthlucida.com/xtally/dokumenty.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:02:51.033880+00:00",
+      "checked_at": "2027-01-01T15:06:54.697822+00:00",
       "status_code": 200,
-      "load_time_ms": 1169,
+      "load_time_ms": 783,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -1579,9 +1563,9 @@
       "name": "XTALLY - TABULKY",
       "url": "https://synthlucida.com/xtally/tabulky.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:03:40.357179+00:00",
+      "checked_at": "2027-01-01T15:07:43.718819+00:00",
       "status_code": 200,
-      "load_time_ms": 855,
+      "load_time_ms": 807,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -1747,9 +1731,9 @@
       "name": "XTALLY - SCANNER",
       "url": "https://synthlucida.com/xtally/scanner.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:04:29.336855+00:00",
+      "checked_at": "2027-01-01T15:08:33.036364+00:00",
       "status_code": 200,
-      "load_time_ms": 796,
+      "load_time_ms": 671,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -1801,9 +1785,9 @@
       "name": "TRIPCOST - LANDING",
       "url": "https://synthlucida.com/tripcost/tripcost-landing-en.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:04:33.199866+00:00",
+      "checked_at": "2027-01-01T15:08:36.739680+00:00",
       "status_code": 200,
-      "load_time_ms": 1583,
+      "load_time_ms": 1585,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -1834,9 +1818,9 @@
       "name": "TRIPCOST - APLIKACE",
       "url": "https://synthlucida.com/tripcost/tripcost-en.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:04:36.289183+00:00",
+      "checked_at": "2027-01-01T15:08:39.809675+00:00",
       "status_code": 200,
-      "load_time_ms": 1293,
+      "load_time_ms": 1274,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -1892,9 +1876,9 @@
       "name": "RELAX PLAYER - LANDING EN",
       "url": "https://synthlucida.com/relaxplayer/index.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:04:40.954387+00:00",
+      "checked_at": "2027-01-01T15:08:44.410721+00:00",
       "status_code": 200,
-      "load_time_ms": 980,
+      "load_time_ms": 1412,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -1958,9 +1942,9 @@
       "name": "RELAX PLAYER - LANDING CZ",
       "url": "https://synthlucida.com/relaxplayer/index-cz.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:04:47.546169+00:00",
+      "checked_at": "2027-01-01T15:08:51.690754+00:00",
       "status_code": 200,
-      "load_time_ms": 877,
+      "load_time_ms": 956,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -2024,13 +2008,13 @@
       "name": "PAGEZEN",
       "url": "https://synthlucida.com/pagezen/index.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:04:53.912445+00:00",
+      "checked_at": "2027-01-01T15:08:58.267509+00:00",
       "status_code": 200,
-      "load_time_ms": 1603,
+      "load_time_ms": 1873,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
-      "links_checked": 4,
+      "links_checked": 6,
       "pwa": {
         "manifest_url": null,
         "manifest_ok": null,
@@ -2614,6 +2598,11 @@
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
         },
         {
+          "text": "✕",
+          "clicked": false,
+          "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
+        },
+        {
           "text": "Privacy Policy",
           "clicked": false,
           "error": "Locator.click: Timeout 2000ms exceeded.\nCall log:\nwaiting for locator(\"button, [role=button], input[type=submit], input["
@@ -2642,13 +2631,13 @@
       "name": "PAGEZEN - LANDING",
       "url": "https://synthlucida.com/pagezen/free-website-builder.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:08:51.385128+00:00",
+      "checked_at": "2027-01-01T15:12:58.300001+00:00",
       "status_code": 200,
-      "load_time_ms": 1567,
+      "load_time_ms": 1534,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
-      "links_checked": 13,
+      "links_checked": 14,
       "pwa": {
         "manifest_url": null,
         "manifest_ok": null,
@@ -2675,10 +2664,12 @@
       "name": "MICHARNA - LANDING",
       "url": "https://synthlucida.com/micharna/michani-liquidu-landing.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:08:54.757081+00:00",
+      "checked_at": "2027-01-01T15:13:01.758348+00:00",
       "status_code": 200,
-      "load_time_ms": 1402,
-      "console_errors": [],
+      "load_time_ms": 1551,
+      "console_errors": [
+        "Failed to load resource: net::ERR_CONNECTION_RESET"
+      ],
       "failed_resources": [],
       "broken_links": [],
       "links_checked": 13,
@@ -2701,18 +2692,18 @@
         "blocked_reasons": [],
         "indexable": true
       },
-      "overall": "ok",
+      "overall": "warn",
       "notes": [
-        "(mimochodem: 1 nedostupných zdrojů ignorováno - blokace třetí strany vůči automatizovanému testu (např. Firebase App Check nebo GoatCounter analytika s detekcí botů), ne chyba webu)"
+        "1 JS/konzolových chyb"
       ]
     },
     {
       "name": "MICHARNA",
       "url": "https://synthlucida.com/micharna/michani-liquidu.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:08:57.811300+00:00",
+      "checked_at": "2027-01-01T15:13:04.966874+00:00",
       "status_code": 200,
-      "load_time_ms": 1327,
+      "load_time_ms": 1346,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -2762,9 +2753,9 @@
       "name": "DJ - LANDING",
       "url": "https://synthlucida.com/dj-landing.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:09:03.036207+00:00",
+      "checked_at": "2027-01-01T15:13:10.150346+00:00",
       "status_code": 200,
-      "load_time_ms": 943,
+      "load_time_ms": 902,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -2795,9 +2786,9 @@
       "name": "DJ - MIXER",
       "url": "https://synthlucida.com/dj.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:09:05.663446+00:00",
+      "checked_at": "2027-01-01T15:13:12.568585+00:00",
       "status_code": 200,
-      "load_time_ms": 1315,
+      "load_time_ms": 1376,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -2900,9 +2891,9 @@
       "name": "PERSONAL PLAYER - LANDING",
       "url": "https://synthlucida.com/personalplayer/personalplayer.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:09:32.778306+00:00",
+      "checked_at": "2027-01-01T15:13:39.691688+00:00",
       "status_code": 200,
-      "load_time_ms": 894,
+      "load_time_ms": 832,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -2962,9 +2953,9 @@
       "name": "CHILLOUT PLAYER - LANDING",
       "url": "https://synthlucida.com/chilloutplayer/chilloutplayer.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:09:38.000255+00:00",
+      "checked_at": "2027-01-01T15:13:45.035676+00:00",
       "status_code": 200,
-      "load_time_ms": 659,
+      "load_time_ms": 711,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -2995,9 +2986,9 @@
       "name": "PIANO GENERATOR - LANDING",
       "url": "https://synthlucida.com/piano-generator-landing-cz.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:09:40.557491+00:00",
+      "checked_at": "2027-01-01T15:13:47.695496+00:00",
       "status_code": 200,
-      "load_time_ms": 959,
+      "load_time_ms": 982,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -3061,9 +3052,9 @@
       "name": "DRAW - Landing",
       "url": "https://synthlucida.com/draw-landing.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:09:47.068054+00:00",
+      "checked_at": "2027-01-01T15:13:53.834038+00:00",
       "status_code": 200,
-      "load_time_ms": 1037,
+      "load_time_ms": 977,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -3094,9 +3085,9 @@
       "name": "RelaxPlayer - DRAW",
       "url": "https://synthlucida.com/draw.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:09:50.099216+00:00",
+      "checked_at": "2027-01-01T15:13:56.562393+00:00",
       "status_code": 200,
-      "load_time_ms": 2578,
+      "load_time_ms": 1479,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
@@ -4351,9 +4342,9 @@
       "name": "Ambient Flow",
       "url": "https://synthlucida.com/relax.html",
       "module": "generic",
-      "checked_at": "2027-01-01T01:20:03.960287+00:00",
+      "checked_at": "2027-01-01T15:24:09.525753+00:00",
       "status_code": 200,
-      "load_time_ms": 8784,
+      "load_time_ms": 8674,
       "console_errors": [],
       "failed_resources": [],
       "broken_links": [],
